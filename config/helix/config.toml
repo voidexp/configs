@@ -5,6 +5,10 @@ trim-trailing-whitespace = true
 trim-final-newlines = true
 insert-final-newline = true
 
+[editor.inline-diagnostics]
+cursor-line = "disable"
+other-lines = "disable"
+
 [keys.normal]
 C-q = ":reflow"
 
