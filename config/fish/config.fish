@@ -9,4 +9,4 @@ fish_add_path $HOME/Software/zls
 # EDITOR
 set -gx EDITOR hx
 
-alias godot "$HOME/Software/godot/bin/godot.linuxbsd.editor.x86_64"
+abbr --add godot godot.linuxbsd.editor.x86_64
