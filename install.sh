@@ -45,21 +45,21 @@ EOF
 echo "Installing icons..."
 cd $root/local/share/icons
 for file in $(ls *.png); do
-  install -D -m 664 $file $HOME/.local/share/icons
+  install -D -m 664 $file $HOME/.local/share/icons/$file
 done
 
 # -- Application desktop files --
 echo "Installing application files..."
 cd $root/local/share/applications
 for file in $(ls *.desktop); do
-  install -D $file $HOME/.local/share/applications
+  install -D $file $HOME/.local/share/applications/$file
 done
 
 # -- Scripts --
 echo "Installing scripts..."
 cd $root/local/bin
 for file in $(ls *.sh); do
-  install -D $file $HOME/.local/bin
+  install -D $file $HOME/.local/bin/$file
 done
 
 # -- Configs --
