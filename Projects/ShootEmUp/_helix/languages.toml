@@ -1,0 +1,3 @@
+[[language]]
+name = "nasm"
+indent = { tab-width = 12, unit = " " }
