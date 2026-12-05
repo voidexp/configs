@@ -10,4 +10,7 @@ fish_add_path $HOME/Software/mesen
 # EDITOR
 set -gx EDITOR hx
 
+# Native-Access wine installation root
+set -gx NI_WINE_PREFIX $HOME/Software/native-access
+
 abbr --add godot godot.linuxbsd.editor.x86_64
