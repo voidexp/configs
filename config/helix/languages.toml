@@ -6,6 +6,19 @@ args = ["127.0.0.1", "6005"]
 name = "gdscript"
 language-servers = ["godot"]
 
-[[markdown]]
-soft-wrap = { enabled = true, wrap-at-text-width = true }
+[[language]]
+name = "markdown"
+soft-wrap = { enable = true, wrap-at-text-width = true }
 text-width = 80
+
+[[language]]
+name = "ca65"
+scope = "source.asm"
+file-types = ["asm", "inc"]
+comment-tokens = ";"
+indent = { tab-width = 4, unit = " " }
+grammar = "ca65"
+
+[[grammar]]
+name = "ca65"
+source = { path="/home/voidexp/.config/helix/runtime/grammars/ca65.so" }
